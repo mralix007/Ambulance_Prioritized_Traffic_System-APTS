@@ -165,6 +165,4 @@ python predict3.py  # Enhanced detection features
 4. Push to the branch (`git push origin feature/improvement`)
 5. Create a Pull Request
 
-### Contact
-
-For further queries, contact: karthik.manikandanmk@gmail.com
+ 
